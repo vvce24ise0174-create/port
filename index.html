@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Y GOVINDA – Information Science & Engineering student at VVCE Mysore. Passionate about building real-world tech solutions with Python, ML, IoT, and Web Dev." />
+  <meta name="keywords" content="Y GOVINDA, portfolio, ISE student, VVCE, machine learning, IoT, Arduino, ESP32, web development" />
+  <meta name="author" content="Y GOVINDA" />
+  <title>Y GOVINDA | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-leaf">🌿</span>
+        <span class="logo-text">YG</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="leaf leaf-1">🍃</div>
+      <div class="leaf leaf-2">🌿</div>
+      <div class="leaf leaf-3">🍃</div>
+      <div class="leaf leaf-4">🌱</div>
+      <div class="leaf leaf-5">🍃</div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, World! 👋</p>
+      <h1 class="hero-name reveal">Y&nbsp;GOVINDA</h1>
+      <div class="hero-role reveal">
+        <span class="role-badge">
+          <span class="role-icon">🎓</span>
+          ISE Student @ VVCE Mysore
+        </span>
+      </div>
+      <p class="hero-tagline reveal">"I build real-world tech solutions"</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary" id="btn-view-work">View My Work</a>
+        <a href="resume.pdf" class="btn btn-outline" id="btn-download-resume" download>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+            <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+          </svg>
+          Download Resume
+        </a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://www.linkedin.com/in/y-govinda-ise-829386404/" target="_blank" rel="noopener" class="social-link" id="hero-linkedin" aria-label="LinkedIn Profile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/vvce24ise0174-create" target="_blank" rel="noopener" class="social-link" id="hero-github" aria-label="GitHub Profile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+        </a>
+        <a href="mailto:VVCE24ISEO174@VVCE.AC.IN" class="social-link" id="hero-email" aria-label="Send Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="about-icon-wrap">🎓</div>
+          <h3>Education</h3>
+          <p class="about-institution">Vidhyavardhaka College of Engineering</p>
+          <p class="about-degree">B.E. – Information Science & Engineering</p>
+          <p class="about-year">2024 – 2028</p>
+          <p class="about-location">📍 Mysore, Karnataka</p>
+        </div>
+        <div class="about-bio reveal">
+          <h3>A Little About Me</h3>
+          <p>
+            Hi! I'm <strong>Y GOVINDA</strong>, a passionate first-year engineering student from
+            <strong>Ballari, Karnataka</strong>, currently pursuing B.E. in Information Science &
+            Engineering at VVCE, Mysore.
+          </p>
+          <p>
+            I love turning ideas into real, working products — whether it's a web page, an
+            embedded IoT system, or a machine learning model. My tagline says it all:
+            <em>"I build real-world tech solutions."</em>
+          </p>
+          <p>
+            I'm always eager to learn, collaborate, and grow as a developer. My current focus
+            is on expanding my skills in Python, Web Development, and IoT with Arduino & ESP32.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-label">📍 Location</span>
+              <span class="meta-value">Ballari, Karnataka</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">📧 Email</span>
+              <span class="meta-value">VVCE24ISEO174@VVCE.AC.IN</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">🎯 Focus</span>
+              <span class="meta-value">Python · IoT · ML · Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My Skills</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal" id="skill-programming">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-web">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🌐</span>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-database">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-aiml">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-iot">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚡</span>
+            <h3>IoT</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Arduino</span>
+            <span class="skill-tag">ESP32</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-soft">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤝</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Communication</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project-event-mgmt">
+          <div class="project-card-top">
+            <div class="project-icon">🌐</div>
+            <span class="project-status completed">✓ Completed</span>
+          </div>
+          <h3 class="project-title">Event Management Website</h3>
+          <span class="project-category">Web Development</span>
+          <p class="project-short">
+            A structured event management webpage providing information about events —
+            name, date, venue, description, and contact details.
+          </p>
+          <div class="project-details" id="details-event-mgmt">
+            <p>
+              This project focuses on building a simple event management webpage using HTML to
+              structure content. It displays essential event information including date, venue,
+              and contact details. HTML is used to design the structure, while CSS enhances the
+              presentation and layout, making the page visually appealing and easy to navigate.
+            </p>
+          </div>
+          <div class="project-toggle-wrap">
+            <button class="project-toggle" id="toggle-event-mgmt" aria-expanded="false" aria-controls="details-event-mgmt">
+              Read more <span class="toggle-arrow">▾</span>
+            </button>
+          </div>
+          <div class="project-tech">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+          </div>
+          <div class="project-links">
+            <span class="project-link-na">🔗 GitHub – N/A</span>
+            <span class="project-link-na">🚀 Live – N/A</span>
+          </div>
+        </div>
+
+        <!-- Placeholder card to hint at future work -->
+        <div class="project-card project-card-ghost reveal" id="project-coming-soon">
+          <div class="ghost-inner">
+            <div class="ghost-icon">🚀</div>
+            <p class="ghost-text">More projects coming soon…</p>
+            <p class="ghost-sub">Currently building new things!</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">🏆</div>
+          <h3>Hackathons</h3>
+          <p class="achievement-status upcoming">Aspiring to participate soon</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">📜</div>
+          <h3>Certifications</h3>
+          <p class="achievement-status upcoming">Exploring platforms like NPTEL & Coursera</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">👨‍💼</div>
+          <h3>Internships</h3>
+          <p class="achievement-status upcoming">Seeking opportunities in tech</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon">🌟</div>
+          <h3>Leadership</h3>
+          <p class="achievement-status upcoming">Growing through college activities</p>
+        </div>
+      </div>
+      <p class="achievements-note reveal">
+        🌱 Early in my journey — every step forward counts!
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal" id="contact-email">
+          <div class="contact-icon">📧</div>
+          <h3>Email</h3>
+          <a href="mailto:VVCE24ISEO174@VVCE.AC.IN" class="contact-link">VVCE24ISEO174@VVCE.AC.IN</a>
+        </div>
+        <div class="contact-card reveal" id="contact-linkedin">
+          <div class="contact-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/y-govinda-ise-829386404/" target="_blank" rel="noopener" class="contact-link">Y GOVINDA – ISE</a>
+        </div>
+        <div class="contact-card reveal" id="contact-github">
+          <div class="contact-icon">🐙</div>
+          <h3>GitHub</h3>
+          <a href="https://github.com/vvce24ise0174-create" target="_blank" rel="noopener" class="contact-link">vvce24ise0174-create</a>
+        </div>
+        <div class="contact-card reveal" id="contact-location">
+          <div class="contact-icon">📍</div>
+          <h3>Location</h3>
+          <p class="contact-link">Ballari, Karnataka, India</p>
+        </div>
+      </div>
+      <div class="contact-resume reveal">
+        <p>Want to know more about me?</p>
+        <a href="resume.pdf" class="btn btn-primary" id="btn-resume-contact" download>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+            <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+          </svg>
+          Download Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo">
+          <span>🌿</span> Y GOVINDA
+        </a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> Y GOVINDA. Built with 🌿 &amp; pure code.</p>
+        <p class="footer-tagline">"I build real-world tech solutions"</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
